@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Typing Speed Test</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Typing Speed Test</h1>
+
+    <!-- Given text (will be controlled by JS logic) -->
+    <p id="quote"></p>
+
+    <!-- Typing area (ONLY ONE) -->
+    <div class="typing-wrapper">
+        <div id="highlight" class="typing-layer"></div>
+        <textarea
+            id="input"
+            class="typing-layer"
+            placeholder="Start typing here..."
+            disabled
+        ></textarea>
+    </div>
+
+    <!-- Stats -->
+    <div class="stats">
+        <p><strong>Level:</strong> <span id="level">1</span></p>
+        <p><strong>Time Left:</strong> <span id="timeLeft">0</span> sec</p>
+        <p><strong>Word Count:</strong> <span id="wordCount">0</span></p>
+    </div>
+
+    <!-- Completion / result message -->
+    <p id="message" style="font-weight: bold;"></p>
+
+    <!-- Buttons -->
+    <button id="startBtn">Start Test</button>
+    <button id="resetBtn">Reset</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

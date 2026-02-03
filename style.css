@@ -1,0 +1,106 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background: #fff;
+    padding: 25px;
+    width: 420px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+#quote {
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+/* =============================
+   TYPING OVERLAY (IMPORTANT)
+   ============================= */
+
+/* =============================
+   TYPING OVERLAY (FINAL FIX)
+   ============================= */
+
+.typing-wrapper {
+    position: relative;
+    width: 100%;
+    height: 130px;
+    margin-bottom: 15px;
+}
+
+/* SHARED typing layer (CRITICAL) */
+.typing-layer {
+    font-family: "Courier New", monospace; /* 🔴 MUST */
+    font-size: 16px;
+    line-height: 24px;                     /* 🔴 FIXED */
+    padding: 12px;
+    box-sizing: border-box;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
+
+/* Both layers perfectly overlap */
+#highlight,
+#input {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+/* Highlight layer */
+#highlight {
+    background: #fff;
+    color: #000;
+    pointer-events: none;
+}
+
+/* Wrong word */
+#highlight .wrong {
+    color: red;
+}
+
+/* Actual textarea */
+#input {
+    background: transparent;
+    color: transparent;
+    caret-color: black;
+    resize: none;
+}
+
+
+/* =============================
+   STATS & BUTTONS
+   ============================= */
+
+.stats {
+    display: flex;
+    justify-content: space-between;
+    margin: 15px 0;
+    font-weight: bold;
+}
+
+button {
+    padding: 8px 15px;
+    margin: 5px;
+    border: none;
+    background: #007bff;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0056b3;
+}
